@@ -1,16 +1,37 @@
-## Hi there 👋
+<img src="assets/escute-ele.png" width="100%" alt="escute ele" />
 
-<!--
-**isaacmendonca31-sudo/isaacmendonca31-sudo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```
+🎓 Engenharia de Software @ Estácio • 6º período
+💻 Jovem aprendiz desenvolvedor @ Câmara Municipal de Goiânia
+🐎 Python • Django • JavaScript • Flutter
+🎮 JoJo's Bizarre Adventure • Games • Treino
+```
 
-Here are some ideas to get you started:
+## 🚀 Projetos em destaque
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🗂️ Organograma Interativo — Câmara Municipal de Goiânia
+Organograma interativo do site da Câmara, feito com HTML, CSS, JavaScript e D3.js.
+🔗 [Ver o projeto](https://github.com/isaacmendonca31-sudo/organograma-camara-goiania) · [Site no ar](https://isaacmendonca31-sudo.github.io/organograma-camara-goiania/)
+
+### 🏋️ FORJA — Diário de treino
+App de treino que criei porque nunca fiquei satisfeito com os apps de academia. Ficha editável, registro série a série, cronômetro, histórico, evolução e ranking C–SSS contra o próprio histórico. PWA em HTML, CSS e JavaScript puro, offline-first — e agora sendo reescrito em Flutter.
+🔗 [Ver o projeto](https://github.com/isaacmendonca31-sudo/forja) · [Site no ar](https://isaacmendonca31-sudo.github.io/forja/) · [Versão Flutter](https://github.com/isaacmendonca31-sudo/forja-flutter)
+
+## 📚 O que estudei na faculdade
+Disciplinas do curso de Engenharia de Software (Estácio):
+
+**Fundamentos**
+Pensamento Computacional · Matemática e Lógica · Métodos Quantitativos · Arquitetura de Computadores · Arquitetura de Sistemas · Sistemas Operacionais · Estrutura de Dados · Banco de Dados
+
+**Desenvolvimento**
+Desenvolvimento Web em HTML5, CSS, JavaScript e PHP · Desenvolvimento Web Full MVC · Programação Orientada a Objetos em Java · Padrões de Projetos de Software com Java · Paradigmas de Linguagens de Programação em Python · Programação em Python para Análise de Dados · Desenvolvimento de Software Seguro · Computação em Nuvem
+
+**Engenharia e processos**
+Requisitos de Sistemas · Modelagem de Sistemas em UML · Modelagem de Processos · Processos de Desenvolvimento de Software · Métodos Ágeis com Scrum · Gerência de Configuração · Indicadores de Desempenho de TI · Engenharia de Usabilidade · Engenharia do Produto
+
+**Contexto**
+Comportamento Organizacional · Direito Cibernético · Sistemas de Informação e Sociedade
+
+## 📫 Contato
+- LinkedIn: (colar o link do perfil aqui)
+- GitHub: @isaacmendonca31-sudo
