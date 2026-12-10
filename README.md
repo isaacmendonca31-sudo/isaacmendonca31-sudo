@@ -4,7 +4,7 @@
 🎓 Engenharia de Software @ Estácio • 6º período
 💻 Jovem aprendiz desenvolvedor @ Câmara Municipal de Goiânia
 🐎 Python • Django • JavaScript • Flutter
-🎮 JoJo's Bizarre Adventure • Games • Treino
+🎮 Games • Treino
 ```
 
 ## 🚀 Projetos em destaque
@@ -19,28 +19,19 @@ App de treino que criei porque nunca fiquei satisfeito com os apps de academia. 
 
 ## 💻 Linguagens & Ferramentas
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="40" alt="Python" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain.svg" height="40" alt="Django" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" height="40" alt="JavaScript" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" height="40" alt="HTML" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" height="40" alt="CSS" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg" height="40" alt="Dart" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" height="40" alt="Flutter" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="40" alt="Git" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" height="40" alt="GitHub" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" height="40" alt="VS Code" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="40" alt="Python" /> <img src="https://cdn.simpleicons.org/django/white" height="40" alt="Django" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" height="40" alt="JavaScript" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" height="40" alt="HTML" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" height="40" alt="CSS" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg" height="40" alt="Dart" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" height="40" alt="Flutter" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="40" alt="Git" /> <img src="https://cdn.simpleicons.org/github/white" height="40" alt="GitHub" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" height="40" alt="VS Code" />
 
 ## 📚 O que estudei na faculdade
 Disciplinas do curso de Engenharia de Software (Estácio):
 
 **Fundamentos**
-Pensamento Computacional · Matemática e Lógica · Métodos Quantitativos · Arquitetura de Computadores · Arquitetura de Sistemas · Sistemas Operacionais · Estrutura de Dados · Banco de Dados
+Pensamento Computacional · Matemática e Lógica · Métodos Quantitativos · Arquitetura de Computadores
 
 **Desenvolvimento**
-Desenvolvimento Web em HTML5, CSS, JavaScript e PHP · Desenvolvimento Web Full MVC · Programação Orientada a Objetos em Java · Padrões de Projetos de Software com Java · Paradigmas de Linguagens de Programação em Python · Programação em Python para Análise de Dados · Desenvolvimento de Software Seguro · Computação em Nuvem
+Desenvolvimento Web em HTML5, CSS, JavaScript e PHP · Desenvolvimento Web Full MVC · Programação Orientada a Objetos · Programação para Dispositivos Móveis
 
 **Engenharia e processos**
-Requisitos de Sistemas · Modelagem de Sistemas em UML · Modelagem de Processos · Processos de Desenvolvimento de Software · Métodos Ágeis com Scrum · Gerência de Configuração · Indicadores de Desempenho de TI · Engenharia de Usabilidade · Engenharia do Produto
+Requisitos de Sistemas · Modelagem de Sistemas em UML · Modelagem de Processos · Processos de Desenvolvimento de Software · Engenharia de Software
 
 **Contexto**
 Comportamento Organizacional · Direito Cibernético · Sistemas de Informação e Sociedade
