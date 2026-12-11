@@ -2,6 +2,10 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&width=700&lines=Ol%C3%A1%2C+eu+sou+o+Isaac+Mendon%C3%A7a;Estudante+de+Engenharia+de+Software;Aprendendo+na+pr%C3%A1tica%2C+um+projeto+de+cada+vez)](https://git.io/typing-svg)
 
+## 📋 Sobre mim
+
+Estou no 6º período de Engenharia de Software na Estácio. Na Câmara Municipal de Goiânia, trabalho como jovem aprendiz desenvolvedor, com Python, Django e SUAP — e foi lá que construí o organograma interativo do site da Câmara. Fora do trabalho, desenvolvo meus próprios projetos: o **Forja**, um diário de treino que nasceu porque eu nunca fiquei satisfeito com os apps de academia.
+
 ## 🚀 Projetos em destaque
 
 ### 🗂️ Organograma Interativo — Câmara Municipal de Goiânia
@@ -25,8 +29,9 @@ App de treino que criei porque nunca fiquei satisfeito com os apps de academia. 
 
 ## 📊 Estatísticas
 
-![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=isaacmendonca31-sudo&show_icons=true&theme=dark)
-![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=isaacmendonca31-sudo&layout=compact&theme=dark)
+![Estatísticas do GitHub](https://github-stats-extended.vercel.app/api?username=isaacmendonca31-sudo&show_icons=true&theme=dark)
+![Linguagens mais usadas](https://github-stats-extended.vercel.app/api/top-langs/?username=isaacmendonca31-sudo&layout=compact&theme=dark)
+![Sequência de contribuições](https://streak-stats.demolab.com?user=isaacmendonca31-sudo&theme=dark)
 
 ![Visitas ao perfil](https://komarev.com/ghpvc/?username=isaacmendonca31-sudo&color=58A6FF&style=flat)
 
@@ -35,6 +40,8 @@ App de treino que criei porque nunca fiquei satisfeito com os apps de academia. 
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/isaacmendonca31-sudo/isaacmendonca31-sudo/output/github-contribution-grid-snake.svg">
   <img alt="Cobrinha das contribuições" src="https://raw.githubusercontent.com/isaacmendonca31-sudo/isaacmendonca31-sudo/output/github-contribution-grid-snake.svg">
 </picture>
+
+![Troféus do GitHub](https://github-profile-trophy.vercel.app/?username=isaacmendonca31-sudo&theme=dark)
 
 ## 📚 O que estudei na faculdade
 Disciplinas do curso de Engenharia de Software (Estácio):
