@@ -1,4 +1,4 @@
-<img src="assets/escute-ele.png" width="100%" alt="escute ele" />
+<img src="assets/vegito.gif" width="100%" alt="escute ele" />
 
 ```
 🎓 Engenharia de Software @ Estácio • 6º período
